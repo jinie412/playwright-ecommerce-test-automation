@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 
-test("Browser Context Playwright test", async ({ browser, page }) => {
+test("@Webst Client App login", async ({ browser, page }) => {
   const productName = "ZARA COAT 3";
   const email = "khanhhan@gmail.com";
   const products = page.locator(".card-body");
