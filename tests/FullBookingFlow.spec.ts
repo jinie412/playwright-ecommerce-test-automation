@@ -27,7 +27,7 @@ function futureDateValue(daysAhead: number): string {
   return futureDate.toISOString().slice(0, 16);
 }
 
-test("@Webst Client App login", async ({ page }) => {
+test("Full booking flow", async ({ page }) => {
   const titleEvent = `Test Event ${Date.now()}`;
   const dateEvent = futureDateValue(10);
 
