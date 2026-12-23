@@ -9,10 +9,7 @@ customtest("Fixtures demo", async ({ authenticatedPage, createOrder }) => {
   await authenticatedPage.getByRole("button", { name: "Orders" }).click();
   await authenticatedPage.locator("tbody").waitFor();
 
-  await expect(authenticatedPage.getByText(createOrder.orderId)).toBeVisible();
-
-
-  
+  await expect(authenticatedPage.getByText(createOrder.orderId)).toBeVisible(); 
 });
 
 
